@@ -1,10 +1,12 @@
 # Data Structure Lab
 
-C++ practice programs adapted from the four teacher-provided documents shared in DS unofficial on 30 November 2026. Each program is standalone.
+Four teacher-shared document sets, organized in numbered folders. Each C++ file is standalone and has a matching PNG containing a real compiled test run (sample input and captured output). Sample records are fictional.
 
-- Unit 01: Library and student management (8 programs)
-- Unit 02: Restaurant and bank management (6 programs)
-- Unit 03: Hospital and inventory (2 programs)
-- Unit 04: Binary tree and BST (2 programs)
+- Assignment_01: DSL Problem Statements, Units I and II (14 programs, including optional menus)
+- Assignment_02: Hospital patient records (linked list and hash chaining)
+- Assignment_03: Inventory system (linked list and hash chaining)
+- Assignment_04: Binary Tree and Binary Search Tree (2 programs)
 
-Compile each main.cpp independently with g++ -std=c++17 main.cpp -o program. Review and run each program before submission.
+Compile with `g++ -std=c++11 filename.cpp -o program`, then run `./program`.
+
+Practice adaptations of the teacher examples; numbering refers to the four document sets, not official assignment numbers.
